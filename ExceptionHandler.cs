@@ -26,10 +26,10 @@ namespace V4CS
                     else
                     {
                         Console.Write("Введи первое число: ");
-                        double a = Int32.Parse(Console.ReadLine());
+                        double a = double.Parse(Console.ReadLine());
 
                         Console.Write("Введи второе число: ");
-                        double b = Int32.Parse(Console.ReadLine());
+                        double b = double.Parse(Console.ReadLine());
 
                         double result = a / b;
                         Console.WriteLine("Ответ: " + result);
